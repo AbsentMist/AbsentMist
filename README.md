@@ -34,7 +34,7 @@ Refonte complète, à partir de zéro, de la plateforme d'inscription d'une asso
 
 `Laravel 12` `PHP 8.2` `Vue.js 3` `Pinia` `Tailwind CSS` `MariaDB` `AWS RDS` `Docker` `PHPUnit` `Vitest`
 
-💻 [Code source](https://github.com/AbsentMist/render-test-app-laravel)
+💻 [Code source](https://github.com/AbsentMist/plateforme-inscription-courses)
 
 ---
 
